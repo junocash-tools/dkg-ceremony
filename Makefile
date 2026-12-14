@@ -2,7 +2,7 @@ BIN := bin/dkg-ceremony
 
 .PHONY: build
 build:
-	cargo build --release
+	cargo build --release --locked
 	mkdir -p bin
 	cp target/release/dkg-ceremony $(BIN)
 
